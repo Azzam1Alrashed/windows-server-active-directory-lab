@@ -19,20 +19,20 @@ A virtual lab that simulates a small company network: one Windows Server domain 
 ## Screenshots
 
 ### Server
-![Server roles](screenshots/01-server-roles.png)
-![Users and OUs](screenshots/02-ad-users-ous.png)
-![DHCP scope](screenshots/03-dhcp-scope.png)
-![NTFS permissions](screenshots/04-ntfs-permissions.png)
-![Group Policy](screenshots/05-group-policy.png)
-![Password policy](screenshots/06-password-policy.png)
+![Server roles](01-server-roles.png)
+![Users and OUs](02-ad-users-ous.png)
+![DHCP scope](03-dhcp-scope.png)
+![NTFS permissions](04-ntfs-permissions.png)
+![Group Policy](05-group-policy.png)
+![Password policy](06-password-policy.png)
 
 ### Client
-![IP configuration](screenshots/07-client-ipconfig.png)
-![Domain user login](screenshots/09-login-whoami.png)
-![Mapped HR drive](screenshots/10-mapped-drive-hr.png)
-![Access denied to IT share](screenshots/11-access-denied-it.png)
-![Weak password rejected](screenshots/12-password-policy-test.png)
-![Remote Desktop session](screenshots/00-RDC-CLIENT.png)
+![IP configuration](07-client-ipconfig.png)
+![Domain user login](09-login-whoami.png)
+![Mapped HR drive](10-mapped-drive-hr.png)
+![Access denied to IT share](11-access-denied-it.png)
+![Weak password rejected](12-password-policy-test.png)
+![Remote Desktop session](00-RDC-CLIENT.png)
 
 ## Tests
 - A domain user signs in and the HR drive maps automatically
